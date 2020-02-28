@@ -1,2 +1,1 @@
-Welcome to the translation wiki!
-翻譯翻譯
+哈囉 我是翻譯
